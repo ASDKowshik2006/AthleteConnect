@@ -1,0 +1,839 @@
+index.html
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AthleteConnect</title>
+
+    
+    <link rel="stylesheet" href="style.css">
+
+    <!--<link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">-->
+</head>
+
+<body>
+
+    <header>
+        <h1>AthleteConnect</h1>
+        <p>Connecting Athletes, Coaches, Recruiters and Opportunities</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="home" class="hero">
+
+        <h2>Connect. Compete. Conquer.</h2>
+
+        <p>
+            AthleteConnect bridges athletes, coaches, recruiters,
+            tournaments, scholarships, sponsorships and career
+            opportunities through a single digital platform.
+        </p>
+
+        <button>Explore Opportunities</button>
+
+    </section>
+
+
+
+    <section id="slider">
+
+        <h2>Sports Highlights</h2>
+
+        <div class="slider-container">
+
+            <img id="slideImage"
+             src="images/slide1.jpg"
+             alt="Sports Image">
+
+        </div>
+
+    </section>
+
+
+
+    <section id="features">
+
+        <h2>Our Features</h2>
+
+        <div class="card-container">
+
+            <article class="card">
+                <h3>🏆 Tournament Updates</h3>
+                <p>
+                    Stay informed about upcoming tournaments,
+                    competitions and sports events.
+                </p>
+            </article>
+
+            <article class="card">
+                <h3>🎯 Coach Connect</h3>
+                <p>
+                    Connect with experienced coaches and trainers
+                    to improve your performance.
+                </p>
+            </article>
+
+            <article class="card">
+                <h3>📊 Performance Tracking</h3>
+                <p>
+                    Monitor achievements, rankings and athletic
+                    progress with ease.
+                </p>
+            </article>
+
+            <article class="card">
+                <h3>💼 Career Opportunities</h3>
+                <p>
+                    Explore scholarships, sponsorships and
+                    government sports quota opportunities.
+                </p>
+            </article>
+
+        </div>
+
+    </section>
+
+    <section id="about">
+
+        <h2>About AthleteConnect</h2>
+
+        <p>
+            AthleteConnect is a modern sports networking platform
+            designed to connect athletes with coaches, recruiters,
+            sponsors and sports organizations. Our mission is to
+            provide every athlete with access to opportunities,
+            training resources and career growth.
+        </p>
+
+        <blockquote>
+            "Every athlete deserves the right opportunity to shine."
+        </blockquote>
+
+    </section>
+
+   
+    <section id="contact">
+
+        <h2>Contact Us</h2>
+
+        <form>
+
+            <label for="name">Full Name</label>
+            <input type="text" id="name" placeholder="Enter your name">
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="Enter your email">
+
+            <label for="sport">Sport Category</label>
+            <input type="text" id="sport" placeholder="Enter your sport">
+
+            <label for="message">Message</label>
+            <textarea id="message" rows="5"
+                placeholder="Enter your message"></textarea>
+
+            <input type="submit" value="Send Message">
+
+        </form>
+
+    </section>
+
+    
+    <footer>
+
+        <p>&copy; 2026 AthleteConnect | All Rights Reserved</p>
+
+        <div class="social-links">
+
+            <a href="https://www.instagram.com/" target="_blank">
+                    INSTAGRAM
+                <!--<i class="fab fa-instagram"></i>-->
+            </a>
+
+            <a href="https://www.youtube.com/" target="_blank">
+                YOUTUBE
+                <!--<i class="fab fa-youtube"></i>-->
+            </a>
+
+            <a href="https://www.facebook.com/" target="_blank">
+                FACEBOOK
+                <!--<i class="fab fa-facebook"></i>-->
+            </a>
+
+            <a href="https://www.linkedin.com/" target="_blank">
+                LINKEDIN
+                <!--<i class="fab fa-linkedin"></i>-->
+            </a>
+
+        </div>
+
+        <p>
+            Follow AthleteConnect for the latest sports opportunities,
+            tournaments and athlete success stories.
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
+
+
+
+style.css
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* =========================
+   BODY
+========================= */
+
+body{
+    background-image: url(coaath.jpg);
+    background-position:center ;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    font-family:Arial, Helvetica, sans-serif;
+    line-height:1.6;
+}
+
+
+
+header{
+    background:#1e3a8a;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+header h1{
+    font-size:40px;
+}
+
+header p{
+    margin-top:10px;
+    font-size:18px;
+}
+
+
+
+nav{
+    background:#0f172a;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+nav ul{
+    list-style:none;
+    text-align:center;
+}
+
+nav ul li{
+    display:inline-block;
+    padding:18px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:gold;
+}
+
+
+
+.hero{
+    height:85vh;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+    color:white;
+    position:relative;
+}
+
+.hero::before{
+    content:"";
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.6);
+}
+
+.hero h2,
+.hero p,
+.hero button{
+    position:relative;
+    z-index:1;
+}
+
+.hero h2{
+    font-size:55px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:22px;
+    width:70%;
+    margin-bottom:25px;
+}
+
+.hero button{
+    padding:14px 30px;
+    border:none;
+    border-radius:5px;
+    background:white;
+    color:#1e3a8a;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.hero button:hover{
+    background:gold;
+    transform:scale(1.05);
+}
+
+
+#slider{
+    text-align:center;
+    padding:50px;
+}
+
+.slider-container{
+    width:80%;
+    margin:auto;
+}
+
+.slider-container img{
+    width:100%;
+    height:500px;
+    border-radius:10px;
+    object-fit:cover;
+}
+
+
+#features{
+    padding:70px 20px;
+    text-align:center;
+}
+
+#features h2{
+    font-size:36px;
+    margin-bottom:40px;
+    color:#1e3a8a;
+}
+
+.card-container{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:25px;
+}
+
+.card{
+    width:260px;
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0px 3px 12px rgba(0,0,0,0.2);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card h3{
+    color:#1e3a8a;
+    margin-bottom:15px;
+}
+
+
+
+#about{
+    padding:70px 20px;
+    text-align:center;
+    background:#eaf2ff;
+}
+
+#about h2{
+    color:#1e3a8a;
+    margin-bottom:20px;
+}
+
+#about p{
+    max-width:800px;
+    margin:auto;
+    font-size:18px;
+}
+
+blockquote{
+    margin-top:25px;
+    font-size:22px;
+    color:#2563eb;
+    font-style:italic;
+}
+
+
+
+#contact{
+    padding:70px 20px;
+    text-align:center;
+}
+
+#contact h2{
+    color:#1e3a8a;
+    margin-bottom:25px;
+}
+
+form{
+    width:50%;
+    margin:auto;
+}
+
+label{
+    display:block;
+    text-align:left;
+    margin-top:15px;
+    font-weight:bold;
+}
+
+input,
+textarea{
+    width:100%;
+    padding:12px;
+    margin-top:5px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+textarea{
+    resize:none;
+}
+
+input[type="submit"]{
+    margin-top:20px;
+    background:#1e3a8a;
+    color:white;
+    border:none;
+    cursor:pointer;
+    font-size:16px;
+    transition:0.3s;
+}
+
+input[type="submit"]:hover{
+    background:#2563eb;
+}
+
+
+
+footer{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+footer p{
+    margin-bottom:15px;
+}
+
+.social-links{
+    margin-top:10px;
+}
+
+.social-links a{
+    color:white;
+    font-size:10px;
+    margin:0 15px;
+    transition:0.3s;
+}
+
+.social-links a:hover{
+    color:gold;
+    transform:scale(1.2);
+}
+
+
+script.js
+
+const images = [
+    "images/slide1.jpg",
+    "images/slide2.jpg",
+    "images/slide3.jpg",
+    "images/slide4.jpg"
+];
+
+let index = 0;
+
+function changeSlide() {
+
+    index++;
+
+    if(index >= images.length){
+        index = 0;
+    }
+
+    document.getElementById("slideImage").src = images[index];
+}
+
+setInterval(changeSlide, 2000);
+
+login.html
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AthleteConnect Login</title>
+
+    <link rel="stylesheet" href="login.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>AthleteConnect</h1>
+        <h2>User Login</h2>
+
+        <form onsubmit="return loginUser()">
+
+            <label for="email">Email Address</label>
+            <input type="email"
+                   id="email"
+                   placeholder="Enter your email"
+                   required>
+
+            <label for="password">Password</label>
+            <input type="password"
+                   id="password"
+                   placeholder="Enter your password"
+                   required>
+
+            <input type="submit" value="Login">
+
+        </form>
+
+        <p>
+            New User?
+            <a href="register.html">Register Here</a>
+        </p>
+
+    </div>
+
+    <script src="login.js"></script>
+
+</body>
+
+</html>
+
+login.css
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:Arial, sans-serif;
+
+    background-image:url("coaath.jpg");
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.container{
+
+    width:420px;
+
+    background:rgba(255,255,255,0.92);
+
+    padding:30px;
+
+    border-radius:12px;
+
+    box-shadow:0px 4px 15px rgba(0,0,0,0.3);
+}
+
+h1{
+
+    text-align:center;
+
+    color:#1e3a8a;
+
+    margin-bottom:10px;
+}
+
+h2{
+
+    text-align:center;
+
+    margin-bottom:25px;
+
+    color:#0f172a;
+}
+
+label{
+
+    display:block;
+
+    margin-top:15px;
+
+    font-weight:bold;
+}
+
+input[type="text"],
+input[type="tel"],
+input[type="email"],
+input[type="password"]{
+
+    width:100%;
+
+    padding:12px;
+
+    margin-top:5px;
+
+    border:1px solid #ccc;
+
+    border-radius:5px;
+}
+
+input[type="submit"]{
+
+    width:100%;
+
+    padding:12px;
+
+    margin-top:25px;
+
+    border:none;
+
+    border-radius:5px;
+
+    background:#1e3a8a;
+
+    color:white;
+
+    font-size:16px;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+input[type="submit"]:hover{
+
+    background:#2563eb;
+}
+
+p{
+
+    text-align:center;
+
+    margin-top:20px;
+}
+
+a{
+
+    text-decoration:none;
+
+    color:#1e3a8a;
+
+    font-weight:bold;
+}
+
+a:hover{
+
+    color:goldenrod;
+}
+
+
+
+login.js
+
+
+function loginUser(){
+
+    let email = document.getElementById("email").value;
+    let password = document.getElementById("password").value;
+
+    // Empty field check
+    if(email === "" || password === ""){
+        alert("Please fill all fields");
+        return false;
+    }
+
+    // Email validation
+    if(!email.includes("@") || !email.includes(".")){
+        alert("Please enter a valid email address");
+        return false;
+    }
+
+   
+    if(password.length < 6){
+        alert("Password must contain at least 6 characters");
+        return false;
+    }
+
+    let hasNumber = /\d/.test(password);
+
+    if(!hasNumber){
+        alert("Password must contain at least one number");
+        return false;
+    }
+
+    alert("Login Successful");
+
+    window.location.href = "index.html";
+
+    return false;
+}
+
+
+register.html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AthleteConnect Registration</title>
+
+    <link rel="stylesheet" href="login.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>AthleteConnect</h1>
+        <h2>User Registration</h2>
+
+        <form onsubmit="return registerUser()">
+
+            <label for="name">Full Name</label>
+            <input type="text"
+                   id="name"
+                   placeholder="Enter your name"
+                   required>
+
+            <label for="phone">Phone Number</label>
+            <input type="tel"
+                   id="phone"
+                   placeholder="Enter phone number"
+                   required>
+
+            <label for="sport">Sport Category</label>
+            <input type="text"
+                   id="sport"
+                   placeholder="Enter your sport"
+                   required>
+
+            <label for="email">Email Address</label>
+            <input type="email"
+                   id="email"
+                   placeholder="Enter email"
+                   required>
+
+            <label for="password">Password</label>
+            <input type="password"
+                   id="password"
+                   placeholder="Create password"
+                   required>
+
+            <label for="confirmPassword">Confirm Password</label>
+            <input type="password"
+                   id="confirmPassword"
+                   placeholder="Confirm password"
+                   required>
+
+            <input type="submit" value="Register">
+
+        </form>
+
+        <p>
+            Already Registered?
+            <a href="login.html">Login Here</a>
+        </p>
+
+    </div>
+
+    <script src="register.js"></script>
+
+</body>
+
+</html>
+
+
+
+register.js
+
+function registerUser(){
+
+    let password =
+        document.getElementById("password").value;
+
+    let confirmPassword =
+        document.getElementById("confirmPassword").value;
+
+    if(password !== confirmPassword){
+
+        alert("Passwords do not match");
+
+        return false;
+    }
+
+    alert("Registration Successful");
+
+    window.location.href = "login.html";
+
+    return false;
+}
+
+

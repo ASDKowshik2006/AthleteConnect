@@ -1,0 +1,209 @@
+/* Reset */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* Body */
+
+body{
+
+    font-family:Arial, sans-serif;
+
+    background-image:url("kovai.jpg");
+
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+
+    color:white;
+
+}
+
+/* Header */
+
+header{
+
+    background:rgba(0,0,0,0.75);
+
+    text-align:center;
+
+    padding:30px;
+
+}
+
+header h1{
+
+    font-size:45px;
+
+    margin-bottom:10px;
+
+}
+
+header p{
+
+    font-size:20px;
+
+    margin-bottom:20px;
+
+}
+
+/* Navigation */
+
+nav a{
+
+    text-decoration:none;
+
+    color:white;
+
+    margin:15px;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+    padding:8px 15px;
+
+    border-radius:5px;
+
+}
+
+nav a:hover{
+
+    background:orange;
+
+    color:black;
+
+}
+
+/* Content Sections */
+
+.container{
+
+    width:80%;
+
+    margin:40px auto;
+
+    background:rgba(0,0,0,0.65);
+
+    padding:30px;
+
+    border-radius:12px;
+
+}
+
+.container h2{
+
+    color:#ffd700;
+
+    margin-bottom:15px;
+
+}
+
+.container h3{
+
+    margin-top:20px;
+
+    color:#00ffff;
+
+}
+
+.container p{
+
+    margin:10px 0;
+
+    line-height:1.8;
+
+}
+
+.container ul{
+
+    margin-left:25px;
+
+    margin-top:10px;
+
+}
+
+.container li{
+
+    margin-bottom:8px;
+
+}
+
+/* Tables */
+
+table{
+
+    width:100%;
+
+    margin-top:20px;
+
+    border-collapse:collapse;
+
+}
+
+table,th,td{
+
+    border:2px solid white;
+
+}
+
+th{
+
+    background:#ff9800;
+
+    color:black;
+
+    padding:12px;
+
+}
+
+td{
+
+    padding:12px;
+
+    text-align:center;
+
+    background:rgba(255,255,255,0.1);
+
+}
+
+/* Footer */
+
+footer{
+
+    background:rgba(0,0,0,0.85);
+
+    text-align:center;
+
+    padding:20px;
+
+    margin-top:40px;
+
+}
+
+footer a{
+
+    color:cyan;
+
+    text-decoration:none;
+
+    margin:10px;
+
+    font-weight:bold;
+
+}
+
+footer a:hover{
+
+    color:yellow;
+
+}
+
+footer p{
+
+    margin-top:10px;
+
+}
